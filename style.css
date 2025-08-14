@@ -1,0 +1,41 @@
+h1 {
+    color: rgb(209, 129, 141);
+    align-self: center;
+}
+
+.highlight {
+    background-color: rgb(232, 186, 165);
+    width: 23%;
+}
+
+body {
+    background-color: rgb(155, 110, 73);
+    display:flex;
+   align-items: center;
+   flex-direction: column;
+   text-align: center;
+}
+
+.img-container{
+    flex-direction: row;
+}
+
+.rounded-image {
+    width: 400px;
+    height:300px;
+    border-radius: 3%;
+    border: 4px rgb(232, 186, 165)
+}
+
+h2 {
+    color: rgb(209, 129, 141);
+}
+
+p {
+    color: rgb(232, 186, 165);
+    width: 90%
+}
+
+.applesauce {
+    text-align: center;
+}
