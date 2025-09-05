@@ -1,20 +1,19 @@
-h1 {
+.highlight {
+    background-color: rgb(232, 186, 165);
+    width: 23%;
     color: rgb(209, 129, 141);
     align-self: center;
 }
 
-.highlight {
-    background-color: rgb(232, 186, 165);
-    width: 23%;
-}
 
-body {
+.body {
     background-color: rgb(155, 110, 73);
     display:flex;
    align-items: center;
    flex-direction: column;
    text-align: center;
 }
+
 
 .img-container{
     flex-direction: row;
@@ -27,15 +26,30 @@ body {
     border: 4px rgb(232, 186, 165)
 }
 
-h2 {
-    color: rgb(209, 129, 141);
-}
 
-p {
+.p {
+    text-align: center;
     color: rgb(232, 186, 165);
     width: 90%
 }
 
-.applesauce {
-    text-align: center;
+
+.fake-button-3d {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(209, 129, 141);
+  color: rgb(232, 186, 165);
+  text-align: center;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px rgb(232, 186, 165);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fake-button-3d:active {
+  box-shadow: 0 2px rgb(155, 110, 73);
+  transform: translateY(2px);
 }
